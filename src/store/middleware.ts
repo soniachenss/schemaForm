@@ -8,6 +8,7 @@ import {
   LinkageRule,
   TraceRecord,
 } from '../engine/types';
+import type { CascadeMeta } from '../engine/action-executor';
 import { formActions } from './formSlice';
 import { traceActions } from './traceSlice';
 
@@ -273,7 +274,7 @@ function processRule(
 export function createCascadeAction(
   fieldId: string,
   value: unknown,
-  ctx: CascadeContext,
+  meta: CascadeMeta,
   formId?: string
 ): AnyAction {
   const action = formActions.setValue({ fieldId, value });
@@ -281,9 +282,9 @@ export function createCascadeAction(
     ...action,
     [CASCADE_FLAG]: true,
     [CASCADE_FORM_ID]: formId,
-    [CASCADE_DEPTH]: ctx.depth,
-    [CASCADE_TOUCHED]: ctx.touchedFields,
-    [CASCADE_ORIGIN]: ctx.originField,
+    [CASCADE_DEPTH]: meta.depth,
+    [CASCADE_TOUCHED]: meta.touchedFields,
+    [CASCADE_ORIGIN]: meta.originField,
   };
 }
 
