@@ -1,0 +1,44 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: Q0DeR-MaG1C-BrAnCh-Fo2-NoN-GiT-Or-No-C0MmIt
+exported_at: "2026-06-11T10:04:41Z"
+modules:
+    "":
+        dir_name: 动态表单联动引擎应用
+        title: 动态表单联动引擎应用
+        scope:
+            - package.json
+            - package-lock.json
+            - tsconfig.json
+            - webpack.config.js
+            - public/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    form_app:
+        dir_name: 动态表单联动引擎
+        title: 动态表单联动引擎
+        scope:
+            - src/components/
+            - src/hooks/
+            - src/store/
+            - src/pages/
+            - src/App.tsx
+            - src/index.tsx
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: form_engine
+    form_engine:
+        dir_name: 表单联动规则引擎
+        title: 表单联动规则引擎
+        scope:
+            - src/engine/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: form_app

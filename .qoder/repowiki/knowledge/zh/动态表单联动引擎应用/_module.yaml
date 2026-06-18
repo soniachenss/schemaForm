@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: ""
+title: 动态表单联动引擎应用
+scope:
+    - package.json
+    - package-lock.json
+    - tsconfig.json
+    - webpack.config.js
+    - public/
+source_files: []
+depends_on: []
+related_to: []

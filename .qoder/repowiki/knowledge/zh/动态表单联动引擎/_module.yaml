@@ -1,0 +1,14 @@
+schema_version: 1
+module_path: form_app
+title: 动态表单联动引擎
+scope:
+    - src/components/
+    - src/hooks/
+    - src/store/
+    - src/pages/
+    - src/App.tsx
+    - src/index.tsx
+source_files: []
+depends_on: []
+related_to:
+    - path: form_engine
